@@ -18,6 +18,10 @@
 - [HideLabel](HideLabel)
 - [InspectorReadOnly](InspectorReadOnly)
 
+### Abstract
+- [SceneScriptable](SceneScriptable)
+- [Singleton](Singleton)
+
 ### Examples
 - [Examples](Examples)
 
