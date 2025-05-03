@@ -1,5 +1,3 @@
-## Null Utilities
-
 The `NullFunc` class provides a set of extension methods for simplifying null and Unity destroyed object checks. These utilities help you write cleaner, more concise conditional logic by encapsulating common `null` or `destroyed` object patterns.
 
 ### `WithNotNull`
