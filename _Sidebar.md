@@ -15,8 +15,8 @@
 - [ObjectTag](ObjectTag)
 
 ### Attributes
-- [HideLabel](Hide-Label-Attributes)
-- [InspectorReadOnly](Inspector-Read-Only-Attributes)
+- [HideLabel](HideLabel)
+- [InspectorReadOnly](InspectorReadOnly)
 
 ### Examples
 - [Examples](Examples)
