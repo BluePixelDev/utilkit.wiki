@@ -20,8 +20,6 @@ myObject.WithNull(obj => Debug.Log("Object is null"));  // Access object if need
 myObject.WithNull(() => Debug.Log("Object is null"));   // No object required in action
 ```
 
----
-
 ### `IsNull`
 
 Checks whether the object is `null` or a Unity object that has been destroyed.
