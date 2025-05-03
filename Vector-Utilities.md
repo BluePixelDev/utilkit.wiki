@@ -36,8 +36,6 @@ v.Clamp(new Vector2(0, 0), new Vector2(5, 5)); // Vector-based clamping
 Vector2 v = Vec2Util.RandomVector2(0, 10);  // Random x/y from 0 to 10
 ```
 
----
-
 ## Vec3 Utilities
 
 Utilities to extend and simplify working with `Vector3`.
