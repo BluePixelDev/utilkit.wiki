@@ -1,9 +1,8 @@
 ## Documentation
-
 - [Home](Home)
+- [Installation](Installation)
 
 ### Utilities
-- [Installation](Installation)
 - [Vector Utilities](Vector-Utilities)
 - [Null Utilities](Null-Utilities)
 - [Gizmos 2D Utilities](Gizmos-2D-Utilities)
