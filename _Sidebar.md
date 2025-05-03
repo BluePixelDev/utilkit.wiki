@@ -4,7 +4,8 @@
 - [Installation](Installation)
 - [Vector Utilities](Vector-Utilities)
 - [Null Utilities](Null-Utilities)
-- [Gizmo Utilities](Gizmo-Utilities)
+- [Gizmos 2D Utilities](Gizmos-2D-Utilities)
+- [Gizmos Utilities](Gizmos-Utilities)
 - [Examples](Examples)
 
 ## Development
