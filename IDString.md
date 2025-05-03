@@ -1,5 +1,3 @@
-# IDString
-
 `IDString` is a serializable wrapper for a string with auto-formatted ID logic.
 
 ## Overview
