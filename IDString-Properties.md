@@ -1,7 +1,3 @@
-Here are clean, GitHub Wiki-style documentation pages for the three utility types you shared: `IDString`, `MaskLayer`, and `ObjectTag`. Each page avoids emojis and dividers as requested.
-
----
-
 # IDString
 
 `IDString` is a serializable wrapper for a string with auto-formatted ID logic.
