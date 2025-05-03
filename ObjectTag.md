@@ -1,5 +1,3 @@
-# ObjectTag
-
 `ObjectTag` is a serializable struct that integrates with Unity's tag system and allows selecting a tag from the Inspector.
 
 ## Overview
