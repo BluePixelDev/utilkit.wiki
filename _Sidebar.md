@@ -29,3 +29,5 @@
 
 - [Contributing](https://github.com/BluePixelDev/utilkit#contributing)
 - [Issue Tracker](https://github.com/BluePixelDev/utilkit/issues)
+
+---
