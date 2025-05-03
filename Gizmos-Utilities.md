@@ -1,5 +1,3 @@
-## Gizmos Utilities
-
 The `GizmosUtil` class provides helpful methods to draw 3D shapes and polylines using Unity’s `Gizmos` API. These tools are useful for visual debugging in the Unity Editor scene view.
 
 ---
