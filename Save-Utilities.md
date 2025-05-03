@@ -1,7 +1,3 @@
-Certainly! Here's the same GitHub Wiki content with no emojis and no dividers, in a clean and professional format:
-
----
-
 # SaveUtil and Encryption Utilities
 
 This page documents the `SaveUtil` class and related encryption tools (`AESEncryption`, `XOREncryption`) used for saving and loading JSON data in Unity projects, with optional encryption support.
