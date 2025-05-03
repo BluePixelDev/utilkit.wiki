@@ -10,9 +10,9 @@
 - [Saving Utilities](Saving-Utilities)
 
 ### Properties
-- [IDString](IDString-Properties)
-- [MaskLayer](MaskLayer-Properties)
-- [ObjectTag](ObjectTag-Properties)
+- [IDString](IDString)
+- [MaskLayer](MaskLayer)
+- [ObjectTag](ObjectTag)
 
 ### Attributes
 - [HideLabel](Hide-Label-Attributes)
