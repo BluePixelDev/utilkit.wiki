@@ -32,5 +32,3 @@ if (myObject.IsNull()) {
     Debug.Log("This object is null or has been destroyed");
 }
 ```
-
-This accounts for Unity's custom `== null` behavior on destroyed objects.
