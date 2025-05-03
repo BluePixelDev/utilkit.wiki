@@ -1,5 +1,3 @@
-# MaskLayer
-
 `MaskLayer` is a serializable struct that simplifies selecting a single Unity layer in the Inspector.
 
 ## Overview
